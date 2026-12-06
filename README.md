@@ -17,14 +17,6 @@ If `py` is unavailable, use `python -m venv .venv` for the first command. The si
 
 `retail_store.db` is **created automatically at first launch**, in the project folder. Keep the database file if you want to preserve your records. It holds products, suppliers, customers, sales and stock history.
 
-## What changed in this version
-
-- **Billing** accepts multiple products, each with its own quantity.
-- Under **Customer details**, choose **New customer** to enter a name plus at least one contact detail (phone/email) **while creating the bill**. Click **Generate bill** once. The customer and the sale are saved together and all purchased product quantities are deducted from stock.
-- For a returning customer, choose **Saved customer** and select their existing record. This links the new sale to the same customer (no duplicate profile).
-- **Store Records → Customers** is a *view-only list* of customer details; there is **no Add Customer form** there. **Reports → Customers** shows each customer's purchase history and spending.
-- If bill creation fails (for example because stock ran out or a phone/email is invalid), **no customer profile or sale is saved**.
-- If a phone/email is already registered, select **Saved customer** instead of creating the same person again.
 
 ## Four pages, limited to the assignment
 
@@ -53,11 +45,6 @@ Retail_Store_Activity2_Minimal_Group12/
 └── retail_store.db        # Automatically created on first run
 ```
 
-## Updating an existing project without losing data
-
-If you already have **the previous multi-product version**, stop Streamlit, back up your `retail_store.db`, and replace **only** `app.py` and `operations.py` with the two updated files. Keep the existing `.streamlit/config.toml` and `retail_store.db` unchanged. You can optionally replace the old `README.md` and `HOW_TO_USE.md` with the new guides. Restart Streamlit. Do not copy an empty database over your current database.
-
-If starting fresh, extract the ZIP and run the commands above. The application creates a blank database and a default Walk-in Customer automatically.
 
 ## Learning outcomes
 
